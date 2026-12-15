@@ -1,0 +1,282 @@
+{
+  "nodes": [
+    {
+      "id": "0000000100000000",
+      "x": 0,
+      "y": 0,
+      "width": 315,
+      "height": 260,
+      "color": "4",
+      "type": "text",
+      "text": "### H01 · Proceso\nFirma de contratos\n\n[[01-Caracterizacion-Dropbox-Sign|Abrir detalle]]"
+    },
+    {
+      "id": "0000000100000001",
+      "x": 475,
+      "y": 0,
+      "width": 315,
+      "height": 260,
+      "color": "4",
+      "type": "text",
+      "text": "### H01 · Norma\nLey de Comercio Electrónico, arts. 14, 15, 52 y 53 · F0\n\n[[02-Marco-Regulatorio-Ecuador|Abrir detalle]]"
+    },
+    {
+      "id": "0000000100000002",
+      "x": 950,
+      "y": 0,
+      "width": 315,
+      "height": 260,
+      "color": "4",
+      "type": "file",
+      "file": "H01-Validez-Firma-Electronica.md",
+      "subpath": "#Riesgo"
+    },
+    {
+      "id": "0000000100000003",
+      "x": 1425,
+      "y": 0,
+      "width": 315,
+      "height": 260,
+      "color": "4",
+      "type": "text",
+      "text": "### H01 · Acción\nLegal e Ingeniería · Validar cada método de firma y limitar su uso a los actos aprobados.\n\n[[H01-Validez-Firma-Electronica|Abrir detalle]]"
+    },
+    {
+      "id": "0000000100000004",
+      "x": 1900,
+      "y": 0,
+      "width": 315,
+      "height": 260,
+      "color": "4",
+      "type": "text",
+      "text": "### H01 · Evidencia\nPDF original, historial exportado, dictamen y certificado si procede.\n\n[[H01-Validez-Firma-Electronica|Abrir detalle]]"
+    },
+    {
+      "id": "0000000200000000",
+      "x": 0,
+      "y": 360,
+      "width": 315,
+      "height": 260,
+      "color": "5",
+      "type": "text",
+      "text": "### H02 · Proceso\nAlta de firmantes\n\n[[01-Caracterizacion-Dropbox-Sign|Abrir detalle]]"
+    },
+    {
+      "id": "0000000200000001",
+      "x": 475,
+      "y": 360,
+      "width": 315,
+      "height": 260,
+      "color": "5",
+      "type": "text",
+      "text": "### H02 · Norma\nLOPDP, arts. 7, 12 y 34 · F1 y F9\n\n[[02-Marco-Regulatorio-Ecuador|Abrir detalle]]"
+    },
+    {
+      "id": "0000000200000002",
+      "x": 950,
+      "y": 360,
+      "width": 315,
+      "height": 260,
+      "color": "5",
+      "type": "file",
+      "file": "H02-Proteccion-Datos-Personales.md",
+      "subpath": "#Riesgo"
+    },
+    {
+      "id": "0000000200000003",
+      "x": 1425,
+      "y": 360,
+      "width": 315,
+      "height": 260,
+      "color": "5",
+      "type": "text",
+      "text": "### H02 · Acción\nPrivacidad y Legal · Cotejar el acuerdo de tratamiento y el aviso con cada finalidad.\n\n[[H02-Proteccion-Datos-Personales|Abrir detalle]]"
+    },
+    {
+      "id": "0000000200000004",
+      "x": 1900,
+      "y": 360,
+      "width": 315,
+      "height": 260,
+      "color": "5",
+      "type": "text",
+      "text": "### H02 · Evidencia\nMatriz de finalidades, anexo aprobado y captura del aviso.\n\n[[H02-Proteccion-Datos-Personales|Abrir detalle]]"
+    },
+    {
+      "id": "0000000300000000",
+      "x": 0,
+      "y": 720,
+      "width": 315,
+      "height": 260,
+      "color": "2",
+      "type": "text",
+      "text": "### H03 · Proceso\nArchivo, correo y API\n\n[[01-Caracterizacion-Dropbox-Sign|Abrir detalle]]"
+    },
+    {
+      "id": "0000000300000001",
+      "x": 475,
+      "y": 720,
+      "width": 315,
+      "height": 260,
+      "color": "2",
+      "type": "text",
+      "text": "### H03 · Norma\nLOPDP, arts. 37, 39, 43 y 55–60 · F1 y F11\n\n[[02-Marco-Regulatorio-Ecuador|Abrir detalle]]"
+    },
+    {
+      "id": "0000000300000002",
+      "x": 950,
+      "y": 720,
+      "width": 315,
+      "height": 260,
+      "color": "2",
+      "type": "file",
+      "file": "H03-Seguridad-y-Transferencias.md",
+      "subpath": "#Riesgo"
+    },
+    {
+      "id": "0000000300000003",
+      "x": 1425,
+      "y": 720,
+      "width": 315,
+      "height": 260,
+      "color": "2",
+      "type": "text",
+      "text": "### H03 · Acción\nSeguridad y Privacidad · Restringir permisos, justificar los flujos internacionales y ensayar la respuesta.\n\n[[H03-Seguridad-y-Transferencias|Abrir detalle]]"
+    },
+    {
+      "id": "0000000300000004",
+      "x": 1900,
+      "y": 720,
+      "width": 315,
+      "height": 260,
+      "color": "2",
+      "type": "text",
+      "text": "### H03 · Evidencia\nInventario por país, soporte jurídico, registros y acta del simulacro.\n\n[[H03-Seguridad-y-Transferencias|Abrir detalle]]"
+    },
+    {
+      "id": "a000000000000000",
+      "x": 0,
+      "y": -360,
+      "type": "file",
+      "file": "03-Hallazgos-y-Priorizacion.md",
+      "width": 790,
+      "height": 260
+    },
+    {
+      "id": "a000000000000001",
+      "x": 950,
+      "y": -360,
+      "type": "file",
+      "file": "Fuentes.md",
+      "width": 790,
+      "height": 260
+    },
+    {
+      "id": "a000000000000002",
+      "x": 1900,
+      "y": -360,
+      "type": "file",
+      "file": "04-Caso-Real-Comparable.md",
+      "width": 790,
+      "height": 260
+    }
+  ],
+  "edges": [
+    {
+      "id": "e000000100000001",
+      "fromNode": "0000000100000000",
+      "fromSide": "right",
+      "toNode": "0000000100000001",
+      "toSide": "left",
+      "label": "se rige por"
+    },
+    {
+      "id": "e000000100000002",
+      "fromNode": "0000000100000001",
+      "fromSide": "right",
+      "toNode": "0000000100000002",
+      "toSide": "left",
+      "label": "permite evaluar"
+    },
+    {
+      "id": "e000000100000003",
+      "fromNode": "0000000100000002",
+      "fromSide": "right",
+      "toNode": "0000000100000003",
+      "toSide": "left",
+      "label": "se reduce con"
+    },
+    {
+      "id": "e000000100000004",
+      "fromNode": "0000000100000003",
+      "fromSide": "right",
+      "toNode": "0000000100000004",
+      "toSide": "left",
+      "label": "se verifica con"
+    },
+    {
+      "id": "e000000200000001",
+      "fromNode": "0000000200000000",
+      "fromSide": "right",
+      "toNode": "0000000200000001",
+      "toSide": "left",
+      "label": "se rige por"
+    },
+    {
+      "id": "e000000200000002",
+      "fromNode": "0000000200000001",
+      "fromSide": "right",
+      "toNode": "0000000200000002",
+      "toSide": "left",
+      "label": "permite evaluar"
+    },
+    {
+      "id": "e000000200000003",
+      "fromNode": "0000000200000002",
+      "fromSide": "right",
+      "toNode": "0000000200000003",
+      "toSide": "left",
+      "label": "se reduce con"
+    },
+    {
+      "id": "e000000200000004",
+      "fromNode": "0000000200000003",
+      "fromSide": "right",
+      "toNode": "0000000200000004",
+      "toSide": "left",
+      "label": "se verifica con"
+    },
+    {
+      "id": "e000000300000001",
+      "fromNode": "0000000300000000",
+      "fromSide": "right",
+      "toNode": "0000000300000001",
+      "toSide": "left",
+      "label": "se rige por"
+    },
+    {
+      "id": "e000000300000002",
+      "fromNode": "0000000300000001",
+      "fromSide": "right",
+      "toNode": "0000000300000002",
+      "toSide": "left",
+      "label": "permite evaluar"
+    },
+    {
+      "id": "e000000300000003",
+      "fromNode": "0000000300000002",
+      "fromSide": "right",
+      "toNode": "0000000300000003",
+      "toSide": "left",
+      "label": "se reduce con"
+    },
+    {
+      "id": "e000000300000004",
+      "fromNode": "0000000300000003",
+      "fromSide": "right",
+      "toNode": "0000000300000004",
+      "toSide": "left",
+      "label": "se verifica con"
+    }
+  ]
+}
