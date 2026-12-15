@@ -1,57 +1,57 @@
-# 01. Caracterización de Dropbox Sign y su Operación
+# 01. Caracterización de Dropbox y Dropbox Sign
 
-## 1. Hechos Documentados (Fuentes de Dropbox)
+## 1. Hechos Documentados (Fuentes Oficiales de la Empresa)
 
 ### Sector y Modelo de Negocio
-* **Sector:** Software como Servicio (SaaS) enfocado en firma electrónica (*eSignature*), gestión de documentos firmados, almacenamiento en la nube y colaboración digital. Dropbox cuenta con más de **700 millones de usuarios registrados** a nivel mundial.
-* **Planes comerciales de Dropbox Sign:**
-  * **Cuenta gratuita:** Permite firmar hasta **3 documentos en línea al mes** (con prueba gratuita de 30 días en planes pagos).
-  * **Planes de usuario/equipo:** Inician desde **$15 / usuario / mes** (facturación anual); los planes Pro o superiores habilitan documentos ilimitados.
-  * **Planes de API (*Dropbox Sign API*):** Niveles **Essentials** (necesidades individuales), **Standard** (necesidades de equipo) y **Premium** (necesidades avanzadas), con precios desde **$75 / 50 solicitudes / mes** (facturación anual) y modo de prueba gratuito para desarrolladores.
+* **Sector:** Tecnología / Software como Servicio (SaaS) de almacenamiento en la nube, colaboración documental y firma electrónica.
+* **Escala:** El ecosistema Dropbox cuenta con más de **700 millones de usuarios registrados** a nivel mundial, con presencia multiplataforma (aplicaciones web, de escritorio y móviles para iOS y Android).
+* **Producto focalizado — Dropbox Sign:** Plataforma diseñada para solicitar, agregar, gestionar y almacenar documentos firmados electrónicamente en línea sin necesidad de impresoras, escáneres ni cambio de aplicación.
 
-### Procesos Relevantes del Sistema de Gestión de Documentos Firmados
-1. **Preparación y plantillas:** Carga de documentos (incluidos PDF y Word), creación y estandarización de plantillas reutilizables, campos de combinación y validación de datos del firmante en tiempo real.
-2. **Flujo de envío y firma:** Selección del documento (desde Dropbox o apps conectadas), asignación de firmantes y campos (firmas, texto, casillas, fechas), envío para firma (los destinatarios no requieren cuenta previa) y recordatorios automáticos por correo electrónico o herramientas de SMS.
-3. **Modalidades de firma:** Permite escribir la firma, capturar una foto desde el teléfono, dibujarla en pantalla táctil o cargar una imagen; soporta 22 idiomas (incluido Español Latinoamérica) y aplicaciones móviles (iOS y Android).
-4. **Custodia, auditoría y gestión documental:** Almacenamiento automático de copias completadas en la cuenta de Dropbox Sign o almacenamiento conectado, **registros de auditoría con marca de tiempo**, permisos de código de acceso y **documentos protegidos contra modificaciones** (a prueba de manipulaciones).
+### Oferta Comercial y Precios Documentados
+* **Dropbox Sign (Web/Equipos):** Cuenta gratuita con **3 documentos gratuitos al mes** para firmar en línea; planes pagos desde **$15 / usuario / mes** (facturación anual) con prueba gratuita de 30 días y firmas ilimitadas en planes Pro o superiores.
+* **Dropbox Sign API:** Para integrar flujos de firma en sitios web o aplicaciones de terceros (planes *Essentials*, *Standard* y *Premium*), desde **$75 / 50 solicitudes / mes** (facturación anual), con modo de prueba gratuito.
+* **Ecosistema complementario Dropbox:** Planes *Plus, Professional, Business* y *Enterprise*, junto con *DocSend*, *Replay*, *Dash* y *Reclaim.ai*.
 
-### Activos de Software e Integraciones
-* **Plataforma web y móvil:** Aplicación web de Dropbox Sign y aplicaciones móviles para iOS y Android (anteriormente HelloSign).
-* **API y SDKs:** Endpoints protegidos mediante **OAuth 2.0**, documentación para desarrolladores, flujo embebido mediante `iFrame` (solicitud, firma y plantillas integradas) y **SDK oficiales en 6 lenguajes** (Python, Ruby, PHP, Java, NodeJS y C#).
-* **Integraciones de productividad:** Conexión directa con Dropbox, Google Drive, Salesforce, OneDrive, Slack y HubSpot.
-* **Ecosistema Dropbox e IA:** En la suite general de Dropbox, los archivos pueden conectarse con asistentes externos de inteligencia artificial (OpenAI/ChatGPT, Anthropic/Claude, Google Gemini, SpaceXAI, Meta Muse y Microsoft Copilot) y productos complementarios (DocSend, Replay, Dash, Reclaim.ai).
+### Procesos Operativos Relevantes
+1. **Gestión del ciclo de vida de acuerdos:** Carga de documentos (incluidos PDF y plantillas reutilizables), arrastre y colocación de campos de firmante (firmas, texto, casillas de verificación, fechas), validación de campos en tiempo real y envío de solicitudes de firma (individuales o masivas) sin que el destinatario requiera crear cuenta.
+2. **Autenticación y trazabilidad:** Seguimiento de estado en tiempo real, notificaciones automáticas, autenticación de firma, permisos por código de acceso, **registros de auditoría con marca de tiempo** (*audit trails*) y almacenamiento automático de copias completadas.
+3. **Resguardo e integridad:** Protección de documentos individuales contra modificaciones (*documentos protegidos / a prueba de manipulaciones*), historial de versiones y recuperación de archivos.
+4. **Integraciones y automatización:**
+   * Conexión con herramientas de productividad y CRM: **Dropbox, Google Drive, Salesforce, OneDrive, Slack y HubSpot**.
+   * Integraciones con asistentes externos de Inteligencia Artificial en la plataforma Dropbox: **OpenAI (ChatGPT), Anthropic (Claude), Google Gemini (Chat y Spark), Microsoft Copilot, SpaceXAI y Meta Muse**.
+   * **API y SDKs:** SDKs oficiales en **Python, Ruby, PHP, Java, NodeJS y C#**, autenticación **OAuth 2.0**, soporte de *iFrame* (solicitud, firma y plantillas integradas) y herramientas de autenticación/envío por **SMS**.
 
-### Seguridad, Certificaciones y Privacidad Declaradas
-* **Cifrado y autenticación:** Cifrado **AES de 256 bits** para documentos almacenados en reposo, cifrado **SSL** en tránsito y autenticación de dos factores (**2FA**).
-* **Estándares declarados:** Cumplimiento declarado con **SOC 2 Tipo II**, **ISO 27001**, **eIDAS** (incluidas firmas electrónicas calificadas — QES — con costo adicional) y **GDPR**.
-* **Residencia de datos:** Opción para empresas de almacenar documentos completados en ubicaciones de residencia de datos globales.
-* **Compromiso de datos:** Dropbox declara que **nunca vende los datos** de los usuarios.
+### Activos de Software y Seguridad Declarada
+* **Activos:** Aplicación web (`sign.dropbox.com`), aplicaciones móviles (*HelloSign, a Dropbox company* / Dropbox Sign en iOS y Android), API REST de Dropbox Sign, SDKs en 6 lenguajes, galería de plantillas y motor de registros de auditoría.
+* **Estándares y controles declarados:**
+  * Cifrado en tránsito (**SSL**) y cifrado en reposo **AES de 256 bits** ("seguridad a nivel bancario").
+  * Cumplimiento declarado con **SOC 2 Tipo II, ISO 27001, eIDAS** (incluyendo Firmas Electrónicas Calificadas - QES), **GDPR** y la Ley **ESIGN** de EE. UU.
+  * Autenticación de dos factores (**2FA**) y opciones de **residencia de datos globales** para almacenar documentos completados.
+  * Política expresa declarada de que Dropbox **nunca vende los datos** de sus usuarios.
 
-### Personal, Terceros y Sectores Usuarios
-* **Áreas de aplicación:** Ventas y desarrollo de negocios, Recursos Humanos (*onboarding*), Legal, Operaciones, TI, Startups, Tecnología Financiera, Inmobiliario y Servicios a la carta.
-* **Terceros que intervienen:** Clientes remitentes, firmantes externos, proveedores de almacenamiento integrado (Google Drive, OneDrive, Salesforce), proveedores de autenticación/mensajería SMS y terceros proveedores de IA (cuando el usuario conecta su cuenta de Dropbox).
+### Usuarios, Áreas y Sectores Objetivo
+* **Áreas empresariales:** Ventas y desarrollo de negocios, Recursos Humanos (*onboarding* de empleados), Legal, Operaciones, TI y Marketing.
+* **Industrias:** Startups, Tecnología financiera (*fintech*), Inmobiliario, Servicios a la carta, Construcción (CAD, BIM, PDF), Medios, Fabricación, Servicios profesionales y Educación (*Dropbox Education*).
+* **Alcance legal declarado por la empresa:** Señala que sus firmas electrónicas son legalmente vinculantes en **Estados Unidos, la Unión Europea, el Reino Unido y muchos países del mundo**, sin mencionar acreditación específica en Ecuador.
 
 ---
 
 ## 2. Inferencias del Grupo
 
-* **Tipos de datos personales tratados:** Al gestionar solicitudes de firma en Ecuador, Dropbox Sign trata datos identificativos y de contacto de remitentes y firmantes (nombres, correos electrónicos, teléfonos para SMS, direcciones IP o metadatos en pistas de auditoría), datos financieros de facturación y el contenido de los contratos. En casos de uso de **Recursos Humanos** o **Educación**, los documentos pueden incluir **categorías especiales de datos** (datos de salud, antecedentes o datos de menores de edad).
-* **Doble rol bajo la normativa ecuatoriana:**
-  * Actúa como **Responsable del tratamiento** respecto a los datos de registro, autenticación, facturación y soporte de sus suscriptores.
-  * Actúa como **Encargado del tratamiento** cuando empresas ecuatorianas utilizan Dropbox Sign para recabar firmas y custodiar documentos de sus propios empleados, clientes o proveedores.
-* **Naturaleza de la firma en Ecuador:** Aunque Dropbox Sign ofrece QES bajo el estándar europeo eIDAS (con costo adicional) y afirma que sus firmas son vinculantes en EE. UU., la UE y el Reino Unido, su flujo estándar (dibujar, escribir o subir imagen de firma con registro de auditoría) no equivale automáticamente a una firma electrónica certificada por una entidad acreditada en Ecuador, salvo verificación o revalidación legal.
-* **Transferencia internacional de datos:** Al ser un servicio en la nube internacional sin infraestructura confirmada en territorio ecuatoriano, el envío, procesamiento y archivo de documentos firmados implica **transferencia o comunicación internacional de datos personales**.
+1. **Tratamiento de datos personales de titulares en Ecuador:** Aunque Dropbox Sign no declare domicilio en el país, al ofrecer su interfaz en español (Latinoamérica) y permitir contrataciones y firmas desde Ecuador, trata datos personales identificativos (nombres, correos electrónicos, direcciones IP, marcas de tiempo, teléfonos para SMS, trazas de auditoría) y contenido contractual de residentes ecuatorianos.
+2. **Doble rol bajo la normativa ecuatoriana de datos:**
+   * Actúa como **Responsable del tratamiento** respecto a los datos de registro, facturación, soporte y telemetría de sus suscriptores.
+   * Actúa como **Encargado del tratamiento** cuando empresas o entidades en Ecuador usan Dropbox Sign para gestionar contratos laborales, comerciales o académicos de sus empleados, clientes o estudiantes.
+3. **Presencia potencial de datos sensibles y de menores:** En flujos de Recursos Humanos (*onboarding*), servicios financieros o *Dropbox Education*, los documentos cargados para firma pueden incluir datos de salud, financieros o de niñas, niños y adolescentes.
+4. **Flujos transfronterizos y comunicación a terceros:** El almacenamiento en la nube internacional, la integración con CRM externos (Salesforce, HubSpot) y el uso de asistentes de IA conectados implican transferencias internacionales de datos y comunicaciones a subencargados o terceros.
+5. **Brecha jurídica de la firma en Ecuador:** La afirmación comercial de que sus firmas son "legalmente vinculantes" se apoya en estándares extranjeros (ESIGN, eIDAS), pero en Ecuador la presunción de autenticidad e integridad procesal (Art. 53 de la Ley de Comercio Electrónico) está reservada a firmas certificadas por una **Entidad de Certificación de Información acreditada** ante ARCOTEL (o revalidadas localmente).
 
 ---
 
 ## 3. Información que Requeriría Confirmación de la Empresa
 
-1. **Presencia jurídica en Ecuador:** Confirmar si Dropbox, Inc. posee sucursal, representante legal o domicilio tributario en Ecuador.
-2. **Acreditación o integración de certificación local:** Confirmar si Dropbox Sign mantiene convenios o revalidación con alguna **Entidad de Certificación de Información acreditada** en Ecuador (Art. 28, 29 y Disposición General Primera de la Ley de Comercio Electrónico) o si sus certificados extranjeros están homologados ante la autoridad ecuatoriana competente.
-3. **Ubicación exacta de servidores (Residencia de Datos):** Confirmar en qué jurisdicciones exactas se alojan los documentos firmados y las pistas de auditoría de usuarios ecuatorianos y si existen opciones regionales en Latinoamérica.
-4. **Contrato de Encargo (DPA) y flujo con IA:** Confirmar si el Anexo de Tratamiento de Datos (DPA) de Dropbox Sign contempla cláusulas compatibles con la LOPDP ecuatoriana y si los documentos almacenados en Dropbox Sign están excluidos por defecto del acceso de integraciones de IA externas.
-5. **Delegado de Protección de Datos (DPO):** Confirmar los datos de contacto de un DPO designado para atender requerimientos de titulares ecuatorianos y de la Autoridad de Protección de Datos Personales.
-
----
-
-**Siguiente paso:** Revisar cómo impacta el marco jurídico ecuatoriano a esta operación en [[02-Marco-Regulatorio-Ecuador]].
+1. **Presencia societaria y representación local:** Confirmar si Dropbox, Inc. planea constituir una sucursal, filial o centro de datos físico en territorio ecuatoriano, o si operará exclusivamente como proveedor transfronterizo.
+2. **Acreditación o revalidación ante ARCOTEL:** Confirmar si Dropbox Sign cuenta con autorización de ARCOTEL como Entidad de Certificación de Información (ECI) o si tiene convenios de revalidación de certificados extranjeros con alguna ECI acreditada en Ecuador.
+3. **Ubicación exacta de servidores y residencia de datos:** Confirmar qué regiones geográficas están disponibles en su opción de "residencia de datos globales" y si garantizan estándares equivalentes o adecuados bajo la LOPDP.
+4. **Flujos de datos hacia integraciones de IA:** Confirmar si los documentos firmados o almacenados en Dropbox Sign quedan excluidos por defecto de lectura o entrenamiento por parte de los modelos de IA integrados (ChatGPT, Claude, Gemini, Copilot, etc.).
+5. **Delegado de Protección de Datos (DPO) y DPA local:** Confirmar si han designado un DPO para la región y si su *Data Processing Addendum* (DPA) contempla los plazos de notificación ecuatorianos (2 días del encargado al responsable; 5 días a la Autoridad/CSIRT) y la devolución/destrucción de datos bajo la LOPDP.

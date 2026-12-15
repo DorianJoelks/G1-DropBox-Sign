@@ -1,32 +1,41 @@
 # Expediente de Debida Diligencia: Dropbox Sign (Sistema de Gestión de Documentos Firmados)
 
-## Información del Proyecto
-* **Empresa analizada:** Dropbox, Inc. (enfocado en **Dropbox Sign** — sistema de firma electrónica y gestión de documentos firmados).
-* **País objetivo de operación:** República del Ecuador.
-* **Integrantes del grupo:** `[Completar nombres y apellidos de los integrantes]`
-* **Fecha de elaboración:** Diciembre de 2026.
-* **Publicación en red social:** `[Insertar enlace a la publicación visual del hallazgo en red social]`
+## 1. Información General del Proyecto
+* **Empresa analizada:** Dropbox, Inc. — Producto focalizado: **Dropbox Sign** (sistema de gestión de documentos firmados electrónicamente y flujos de firma en la nube, integrado al ecosistema Dropbox).
+* **Escenario operativo:** Prestación del servicio SaaS y API de firma electrónica y gestión documental en Ecuador, incluyendo el análisis de impacto ante una eventual instalación de infraestructura o centro de datos local y contratación con sectores público y privado.
+* **Integrantes del grupo:** *(Completar con los nombres de los integrantes antes de la entrega en Moodle)*
+* **Publicación en red social:** *(Pegar aquí el enlace público al resumen visual del hallazgo una vez publicado)*
+* **Mapa visual:** [[Mapa-de-debida-diligencia.canvas]] *(crear/vincular en Obsidian usando la guía de conexiones incluida en `03-Hallazgos-y-Priorizacion.md`)*.
 
 ---
 
-## Alcance del Análisis
-Este expediente evalúa la operatividad y el cumplimiento normativo de **Dropbox Sign** en Ecuador, abarcando el envío, firma electrónica, registro de auditoría, almacenamiento en la nube e integraciones (incluyendo API y eventuales flujos con asistentes de IA), con énfasis en la validez jurídica de las firmas electrónicas y la protección de datos personales.
+## 2. Alcance del Análisis
+Este expediente evalúa la viabilidad jurídica y operativa de **Dropbox Sign** en la República del Ecuador, siguiendo la cadena de trazabilidad exigida:
+**Proceso empresarial → Norma ecuatoriana aplicable → Riesgo identificado → Acción propuesta → Evidencia verificable de cumplimiento.**
 
-> **Pregunta clave de exposición:** *¿Qué debería hacer primero la empresa, por qué y cómo comprobarían que lo hizo?* (Ver desarrollo completo en [[03-Hallazgos-y-Priorizacion]]).
+El análisis cubre los **siete ejes regulatorios** establecidos en las especificaciones del taller:
+1. Código Orgánico Integral Penal (COIP) y delitos informáticos.
+2. Protección de datos personales (LOPDP y reforma de 2026).
+3. Comercio electrónico, firmas electrónicas y mensajes de datos (Ley de Comercio Electrónico y regulación ARCOTEL).
+4. Transparencia y acceso a la información pública (LOTAIP y Reglamento).
+5. Propiedad intelectual (Constitución, Ley de Comercio Electrónico y referencia al COESCCI).
+6. Contratos de software desde la perspectiva del proveedor y del contratante.
+7. Ciberseguridad (Ley Orgánica para el Fortalecimiento de la Ciberseguridad, R.O. 290 de 22-may-2026).
 
 ---
 
-## Mapa y Notas del Expediente
+## 3. Pregunta Clave de Exposición
+> **¿Qué debería hacer primero la empresa, por qué y cómo comprobarían que lo hizo?**
 
-### Mapa Visual
-* [[Mapa-de-debida-diligencia.canvas]] *(Mapa principal en Obsidian Canvas con tarjetas vinculadas y relaciones etiquetadas)*.
+La respuesta priorizada y la comparación de alternativas se encuentran desarrolladas en [[03-Hallazgos-y-Priorizacion]] y ampliadas para defensa oral en [[Sustentacion-Proyecto-Dropbox-Sign]].
 
-### Notas de Análisis
-1. [[01-Caracterizacion-Dropbox-Sign|Caracterización de Dropbox Sign y su operación]]
-2. [[02-Marco-Regulatorio-Ecuador|Análisis del marco regulatorio ecuatoriano (7 ejes)]]
-3. [[03-Hallazgos-y-Priorizacion|Hallazgos, acciones propuestas y decisión prioritaria]]
-4. [[04-Caso-Real-Comparable|Análisis de caso real comparable]]
+---
 
-### Documentación de Soporte y Evidencias
-* [[Fuentes|Fuentes oficiales, documentación de la empresa y bibliografía]]
-* [[Uso-de-IA|Índice y registro técnico del uso de IA (o verificaciones equivalentes)]] *(vincular a los archivos dentro de la carpeta `evidencias-ia/`)*
+## 4. Índice de Notas del Expediente
+* [[01-Caracterizacion-Dropbox-Sign]] — Sector, procesos, personal/terceros, activos de software, tipos de datos y clasificación epistémica (hechos, inferencias y puntos por confirmar).
+* [[02-Marco-Regulatorio-Ecuador]] — Análisis exhaustivo de los 7 ejes normativos con artículos vigentes y aplicabilidad.
+* [[03-Hallazgos-y-Priorizacion]] — Cuatro hallazgos trazables, decisión prioritaria comparada y guía de relaciones para el Canvas.
+* [[04-Caso-Real-Comparable]] — Estructura para el análisis del caso real comparable *(pendiente de incorporar fuente externa documentada)*.
+* [[Fuentes]] — Normativa oficial ecuatoriana, documentación de Dropbox / Dropbox Sign y referencias complementarias.
+* [[Uso-de-IA]] — Registro de interacciones relevantes con IA y estructura para `evidencias-ia/`.
+* [[Sustentacion-Proyecto-Dropbox-Sign]] — Guía personal de defensa y contexto jurídico aplicado para responder preguntas en la exposición.
