@@ -2,81 +2,76 @@
 
 ## 1. Matriz de Hallazgos Trazables
 
-### Hallazgo 1: Brecha de validez probatoria y presunción legal de las firmas electrónicas en Ecuador
-* **Proceso de la empresa:** Generación, envío y archivo de contratos firmados electrónicamente mediante la interfaz web o API de Dropbox Sign bajo la promesa comercial de ser "legalmente vinculantes en muchos países del mundo".
-* **Obligación legal aplicable:** Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos (**Arts. 14, 15, 28, 29, 52, 53 y Disposición General Primera**) y regulación de **ARCOTEL** (Norma Técnica ARCOTEL-2024-0176). Solo las firmas certificadas por una Entidad de Certificación de Información (ECI) acreditada —o revalidadas localmente— gozan de la **presunción legal** de integridad y autoría del **Art. 53** y habilitan la desmaterialización de documentos que por ley requieren instrumento físico.
-* **Riesgo identificado:** Riesgo jurídico y comercial de que contratos firmados en Ecuador (especialmente laborales, inmobiliarios, financieros o con el sector público) sean impugnados en juicio por carecer de certificado acreditado/revalidado ante ARCOTEL, perdiendo la presunción del Art. 53 y trasladando la carga probatoria al cliente; además de eventual responsabilidad por información insuficiente al consumidor (Art. 50).
-* **Acción propuesta:**
-  1. Integrar mediante la API o flujo de firma un módulo compatible con certificados de ECI acreditadas en Ecuador (como FirmaEC / proveedores autorizados por ARCOTEL) o gestionar la revalidación de certificados bajo el Art. 28.
-  2. Incluir un aviso claro en español (Ecuador) diferenciando entre firma electrónica simple/avanzada (con *audit trail*) y firma electrónica certificada bajo normativa ecuatoriana.
-* **Quién ejecuta:** Dirección de Producto / Alianzas Estratégicas y Departamento Legal de Dropbox Sign.
-* **Evidencia de cumplimiento:** Convenio técnico/comercial de interoperabilidad o revalidación con una ECI acreditada en el listado oficial de ARCOTEL, documentación técnica de la API con soporte de firma certificada local y captura de los Términos/avisos diferenciados en español.
+### Hallazgo 1: Brecha de validez probatoria privilegiada de las firmas de Dropbox Sign en Ecuador
+* **Proceso de la empresa:** Solicitud, emisión y custodia de firmas electrónicas simples y certificados extranjeros (eIDAS/QES) a través de la aplicación web y la API de Dropbox Sign.
+* **Obligación legal:** Para que una firma electrónica goce de **presunción legal de autoría e inalterabilidad** en juicio en Ecuador, debe estar certificada por una **Entidad de Certificación de Información (ECI) acreditada ante ARCOTEL** o revalidada por una ECI acreditada (Ley de Comercio Electrónico, Arts. 28, 29, 53 y Disposición General Primera; Norma Técnica ARCOTEL-2024-0176).
+* **Riesgo identificado:** Las firmas generadas únicamente con Dropbox Sign se admiten solo como medio de prueba simple (Art. 52), sin presunción legal (Art. 53), exponiendo a los clientes ecuatorianos a impugnaciones judiciales donde deban costear peritajes técnicos (Art. 54), además de impedir la desmaterialización válida de documentos físicos (Art. 7).
+* **Acción propuesta:** Integrar mediante **Dropbox Sign API** un flujo de firma compatible con **certificados acreditados ante ARCOTEL** (ej. Security Data, ANF AC, UANATACA, Banco Central) o suscribir un convenio de revalidación de certificados con una ECI nacional, complementado con verificación en **FirmaEC**.
+* **Quién ejecuta:** Equipo de Producto / Ingeniería de Integraciones (API) y Departamento Legal de Dropbox.
+* **Evidencia de cumplimiento:** Documentación técnica del conector/API con ECI acreditada ante ARCOTEL, contrato de revalidación vigente y prueba exitosa de validación de un PDF firmado en el portal oficial **FirmaEC**.
 
 ---
 
-### Hallazgo 2: Ausencia de Anexo de Tratamiento de Datos (DPA) y garantías de transferencia internacional adaptados a la LOPDP
-* **Proceso de la empresa:** Almacenamiento en la nube de documentos firmados (contratos laborales, NDA, fichas financieras o educativas) y conexión con integraciones externas (CRM e IA).
-* **Obligación legal aplicable:** LOPDP (**Art. 3.3** ámbito extraterritorial; **Art. 12** derecho a información; **Art. 34 y 35** contrato de encargo y subencargados; **Arts. 55–60** transferencias internacionales; **Art. 47.10** confidencialidad del personal).
-* **Riesgo identificado:** Infracción grave sancionable con multa de **0.7% a 1% del volumen de negocio** (LOPDP **Arts. 68, 70 y 72**) por tratar o transferir datos de residentes ecuatorianos fuera del país sin garantías adecuadas acreditadas, sin contrato de encargo ajustado a la ley ecuatoriana o sin consentimiento informado previo para comunicaciones a terceros.
-* **Acción propuesta:** Publicar un **Anexo de Tratamiento de Datos (DPA) específico para Ecuador** alineado con los Arts. 34 y 35 de la LOPDP, respaldar las transferencias internacionales mediante garantías adecuadas o Normas Corporativas Vinculantes (Arts. 57–58) y mantener desactivadas por defecto las integraciones de IA sobre repositorios de documentos firmados.
-* **Quién ejecuta:** Delegado de Protección de Datos (DPO) y Equipo Legal/Privacidad de Dropbox.
-* **Evidencia de cumplimiento:** Texto vigente del DPA publicado con cláusulas LOPDP, registro de aceptación contractual por parte de clientes corporativos en Ecuador, configuración por defecto verificable en el panel de administración y registro ante la Autoridad de Protección de Datos (Art. 51).
+### Hallazgo 2: Falta de Anexo de Tratamiento de Datos (DPA) adaptado a la LOPDP y transferencia internacional sin garantías locales
+* **Proceso de la empresa:** Almacenamiento en la nube global de documentos firmados (contratos laborales, NDA, fichas con datos personales) y eventual acceso por terceros integrados.
+* **Obligación legal:** Regular la relación B2B mediante un contrato de encargo de tratamiento con instrucciones claras y devolución/destrucción al término (LOPDP Art. 34), suscribir confidencialidad con el personal (Art. 47 num. 10), informar previamente (Art. 12) y respaldar las transferencias internacionales fuera de Ecuador (Arts. 55–60).
+* **Riesgo identificado:** Sanciones por infracciones graves de **0.7% a 1%** del volumen de negocio (LOPDP Arts. 68, 70 y 72) por ausencia de contratos de confidencialidad/encargo o por transferencia internacional de datos sin garantías adecuadas ni registro en el Registro Nacional.
+* **Acción propuesta:** Publicar un **Anexo de Tratamiento de Datos (DPA) específico para Ecuador** alineado con los Arts. 34, 35, 43 y 47 de la LOPDP, respaldar las transferencias internacionales mediante garantías contractuales vinculantes (Art. 57) y habilitar opciones de residencia de datos documentadas.
+* **Quién ejecuta:** Departamento Legal, Privacidad y Delegado de Protección de Datos (DPO).
+* **Evidencia de cumplimiento:** Texto del DPA publicado en los Términos de Dropbox Sign, registros electrónicos (*logs*) de aceptación contractual por clientes corporativos y constancia de inscripción en el Registro Nacional de Protección de Datos Personales.
 
 ---
 
-### Hallazgo 3: Desalineación del protocolo de respuesta a incidentes frente a los plazos duales (LOPDP + Ley de Ciberseguridad 2026)
-* **Proceso de la empresa:** Monitoreo de seguridad, custodia de *audit trails* y gestión de vulneraciones sobre documentos firmados (o eventual operación de un centro de datos en Ecuador).
-* **Obligación legal aplicable:** LOPDP **Art. 43** (reformado por el **Art. 14 de la Ley Orgánica para el Fortalecimiento de la Ciberseguridad**, R.O. 290 de 22-may-2026) y **Art. 46**; Ley de Ciberseguridad **Arts. 20-G, 20-H, 20-I y 20-R**. Exige notificar en **2 días** del encargado al responsable, **5 días** a la Autoridad de Protección de Datos, organismo de control y **CSIRT correspondiente**, y **3 días** al titular si existe riesgo.
-* **Riesgo identificado:** Exposición a sanciones acumuladas o de máxima gravedad: en LOPDP multa de **0.7% a 1%** por no notificar brechas (Art. 68), y en la Ley de Ciberseguridad infracción **muy grave** sancionable con **1% a 1.5% del volumen de negocio** (Arts. 20-R y 20-U) por no informar ciberataques o brechas que afecten derechos de terceros, además de prohibición temporal de contratar con el Estado (Art. 20-W).
-* **Acción propuesta:** Actualizar el *Incident Response Plan* (IRP) de Dropbox Sign incorporando los flujos y plazos obligatorios de **2, 3 y 5 días** y los canales de reporte hacia el CSIRT Nacional / EcuCERT y la Autoridad de Protección de Datos de Ecuador.
-* **Quién ejecuta:** Equipo de Seguridad de la Información (SOC / CISO) y DPO.
-* **Evidencia de cumplimiento:** Manual actualizado de respuesta a incidentes con matriz de plazos para Ecuador, plantillas oficiales de notificación al CSIRT/Autoridad y actas de simulacros anuales de ciberseguridad.
+### Hallazgo 3: Desalineación en notificación de incidentes de seguridad ante autoridades ecuatorianas (CSIRT y APDP)
+* **Proceso de la empresa:** Monitoreo de seguridad, gestión de registros de auditoría (*audit trail*) y respuesta ante brechas sobre documentos custodiados en Dropbox Sign.
+* **Obligación legal:** Notificar vulneraciones de seguridad en **5 días** a la Autoridad de Protección de Datos, al órgano de control y al **CSIRT correspondiente** (LOPDP Art. 43 reformado en may-2026) y en **3 días** al titular (Art. 46); como encargado, avisar al cliente en **2 días** (Art. 43). Bajo la **Ley de Ciberseguridad (2026)**, como Prestador de Servicios Digitales (PSD), debe informar oportunamente incidentes al contratante y mantener un **punto de contacto técnico permanente** (Art. 20-I nums. 3–5).
+* **Riesgo identificado:** Multas acumulativas de **0.7% a 1%** (LOPDP Art. 72) y de **1% a 1.5%** del volumen de negocio por infracción muy grave en ciberseguridad al ocultar incidentes críticos o no informar brechas causadas por ciberataques (Ley de Ciberseguridad Art. 20-R y Art. 20-U), además de restricciones para contratar con el Estado (Art. 20-W).
+* **Acción propuesta:** Actualizar el *Incident Response Plan* de Dropbox Sign para incluir los plazos de **2, 3 y 5 días**, designar el punto de contacto técnico permanente en contratos corporativos y habilitar el canal de reporte al **CSIRT Nacional / EcuCERT**.
+* **Quién ejecuta:** Equipo de Seguridad de la Información (SOC) y DPO.
+* **Evidencia de cumplimiento:** Procedimiento operativo de respuesta a incidentes actualizado, bitácora de simulacro de notificación con marcas de tiempo y cláusula de contacto técnico 24/7 en contratos B2B.
 
 ---
 
-### Hallazgo 4: Exposición a responsabilidad penal y contractual por accesos indebidos o custodia de archivos públicos
-* **Proceso de la empresa:** Envío de enlaces de firma por correo/SMS y eventual contratación con entidades públicas o concesionarias ecuatorianas que custodien archivos públicos en Dropbox Sign.
-* **Obligación legal aplicable:** **COIP Arts. 229, 230, 232 y 234** (prevención de interceptación, *phishing*, revelación de bases de datos y acceso no consentido); **LOTAIP Arts. 3, 4 y 23** (custodia y acceso a archivos públicos por privados depositarios); y **Ley de Comercio Electrónico Arts. 3 y 49–50**.
-* **Riesgo identificado:** Compromiso de enlaces de firma (*phishing* tipificado en COIP Art. 230.2) o imposibilidad de entregar documentación pública solicitada bajo LOTAIP (multa de **$100 a $500 USD diarios** al representante legal en caso de incumplimiento judicial, Art. 23).
-* **Acción propuesta:** Exigir autenticación reforzada (2FA / código de acceso / SMS) para documentos de alto valor, habilitar auditorías periódicas (*pentesting* autorizado bajo la exención del Art. 232 reformado del COIP) y establecer cláusulas específicas de exportación y acceso público para clientes del sector público bajo LOTAIP.
-* **Quién ejecuta:** Equipo de Ingeniería de Seguridad y Gerencia de Cuentas Públicas/Legales.
-* **Evidencia de cumplimiento:** Registros de configuración obligatoria de 2FA/códigos de acceso, contratos de autorización de pruebas de penetración (*hacking ético*) con informes de remediación y adenda contractual para entidades sujetas a LOTAIP.
+### Hallazgo 4: Riesgo de incumplimiento de custodia, disociación y suspensión del RUP al contratar con sujetos obligados por la LOTAIP (2023)
+* **Proceso de la empresa:** Gestión y archivo digital de contratos y documentos firmados cuando el cliente es una entidad pública ecuatoriana o una persona jurídica privada que maneja recursos públicos, presta servicios públicos o posee información pública (LOTAIP Art. 8).
+* **Obligación legal:** Garantizar la custodia íntegra sin alteración ni destrucción de documentos públicos digitales y la protección de datos personales contenidos (LOTAIP Art. 10), facilitar la entrega en formatos digitales/datos abiertos dentro de **10 días** (+5 de prórroga, Art. 34) y permitir generar **versiones públicas con disociación** cuando un documento mezcle información pública y confidencial/reservada (Art. 5.4 y Art. 37).
+* **Riesgo identificado:** Responsabilidad solidaria por pérdida o alteración documental (Art. 10), responsabilidad administrativa/civil/penal del representante legal (Art. 39) y, para **sujetos obligados de derecho privado**, **suspensión del Registro Único de Proveedores (RUP)** mientras dure el incumplimiento de transparencia activa o pasiva (LOTAIP Art. 43).
+* **Acción propuesta:** Incorporar en los planes corporativos/gubernamentales de Dropbox Sign políticas de retención inalterable, exportación en formatos abiertos y herramientas de tachado/disociación previa de datos personales antes de publicar o entregar documentos contractuales.
+* **Quién ejecuta:** Equipo de Producto (Configuración Enterprise) y Área Comercial Sector Público / Cumplimiento.
+* **Evidencia de cumplimiento:** Guía de configuración de retención y exportación en formatos abiertos, demostración funcional de generación de versión pública disociada y cláusula de custodia documental en contratos con clientes sujetos al Art. 8 de la LOTAIP.
 
 ---
 
 ## 2. Decisión Prioritaria (Pregunta Clave de Exposición)
 
-> **¿Qué debería hacer primero la empresa, por qué y cómo comprobarían que lo hizo?**
+> **Pregunta:** *¿Qué debería hacer primero la empresa, por qué y cómo comprobarían que lo hizo?*
 
-### Hallazgo elegido para atender primero: **Hallazgo 1 (Validez probatoria y adecuación de firma electrónica ante ARCOTEL) junto con el marco habilitante de contratación (Hallazgo 2 - DPA)**
-Dentro de los cuatro hallazgos, la prioridad número uno para **Dropbox Sign** en Ecuador es **resolver la adecuación jurídica de la firma electrónica bajo la Ley de Comercio Electrónico (Hallazgo 1)** antes de escalar comercialmente en el país.
+### Hallazgo Elegido como Prioridad #1: **Hallazgo 1 (Validez jurídica y presunción probatoria de la firma electrónica en Ecuador)**
 
-### Comparación de dos acciones posibles
-| Criterio | Opción A: Operar solo con firma electrónica simple + *audit trail* y aviso de descargo | Opción B: Integrar soporte/revalidación con ECI acreditada ante ARCOTEL + aviso diferenciado por tipo de firma |
+### Comparación de Dos Acciones Posibles
+
+| Criterio | Acción A: Operar tal como está (solo firma electrónica simple / eIDAS) | Acción B (Elegida): Integrar ECI acreditada ante ARCOTEL vía API o revalidación |
 | :--- | :--- | :--- |
-| **Descripción** | Mantener el producto tal como opera globalmente, agregando un *disclaimer* indicando que la firma no cuenta con certificado acreditado en Ecuador. | Permitir mediante API/flujo que los clientes en Ecuador firmen con certificados emitidos o revalidados por una ECI acreditada ante ARCOTEL (Art. 28 y Disp. Gen. 1ª), manteniendo la firma simple solo para acuerdos de bajo riesgo con aviso expreso. |
-| **Impacto jurídico** | Mantiene la validez básica como mensaje de datos (Art. 52), pero **no otorga la presunción legal del Art. 53** ni sirve para desmaterialización formal ni contratación pública/regulada. | Habilita la **presunción legal de autoría e integridad (Art. 53)**, cumple estándares del sector público, financiero e inmobiliario y elimina el riesgo de publicidad engañosa al consumidor (Art. 50). |
-| **Costo y tiempo** | Muy bajo costo y rápida implementación, pero limita severamente el mercado B2B/B2G en Ecuador. | Requiere alianza técnica con una ECI local y desarrollo de integración en la API, pero desbloquea el mercado corporativo y regulado con plena seguridad jurídica. |
+| **Cobertura legal en Ecuador** | Entra solo como medio de prueba simple (Art. 52 Ley Comercio Electrónico). | Goza de **presunción legal** de autoría e integridad (Art. 53) y habilita desmaterialización (Art. 7). |
+| **Riesgo para el cliente** | Alto: si la contraparte niega la firma, el cliente debe probar técnicamente su validez (Art. 54). | Bajo: se invierte la carga de la prueba; la firma se valida directamente en **FirmaEC**. |
+| **Viabilidad técnica y comercial** | Nula barrera inicial, pero bloquea adopción en sector público, banca, notarías y contratos críticos. | Alta viabilidad usando la **Dropbox Sign API** existente o mediante convenio de revalidación (Disp. Gen. 1ª). |
 
-### Justificación de la elección
-Se elige la **Opción B**. Porque el *core* del negocio de Dropbox Sign es ofrecer acuerdos "legalmente vinculantes"; si el producto principal carece de presunción probatoria en el país donde opera (Art. 53 Ley de Comercio Electrónico) y sus clientes descubren en un litigio que su firma puede ser impugnada con carga de prueba invertida, la propuesta de valor colapsa y expone a Dropbox a reclamos bajo el Art. 50 y la Ley de Defensa del Consumidor. La Opción B convierte una barrera regulatoria en ventaja competitiva inmediata.
+### Justificación de la Elección
+**Dropbox Sign debe ejecutar primero la Acción B** porque su propuesta de valor central (*"acuerdos legalmente vinculantes"*) pierde fuerza en Ecuador si el documento firmado carece de la presunción legal del **Art. 53 de la Ley de Comercio Electrónico**. Resolver la compatibilidad con entidades acreditadas por **ARCOTEL** (o revalidar sus certificados conforme al Art. 28 y Disposición General Primera) es el habilitador comercial y jurídico indispensable antes de escalar ventas corporativas o gubernamentales en el país.
 
-### Cómo comprobarían que lo hizo
-1. Verificando la publicación del **convenio o integración técnica** con al menos una Entidad de Certificación de Información (ECI) vigente en el **listado oficial de ARCOTEL**.
-2. Ejecutando una **prueba funcional de extremo a extremo** en la plataforma/API firmando un PDF con certificado ecuatoriano y validando el documento resultante en **FirmaEC** (verificando integridad criptográfica y cadena de confianza).
-3. Revisando en los Términos de Servicio y en la interfaz de usuario en español la **advertencia clara** sobre cuándo se utiliza firma simple vs. firma certificada en Ecuador.
+### ¿Cómo Comprobaríamos que lo Hizo?
+1. Verificando la publicación oficial del conector o alianza con una **ECI acreditada en el catastro de ARCOTEL**.
+2. Ejecutando una prueba real de firma de un documento PDF desde Dropbox Sign y validándolo en la plataforma oficial **FirmaEC** (comprobando resultado válido sin alteraciones y trazabilidad del certificado).
+3. Revisando la actualización de la página legal de Dropbox Sign (`sign.dropbox.com/es-LA/`) donde se indique expresamente el alcance y soporte para Ecuador.
 
 ---
 
-## 3. Guía de Conexiones para `Mapa-de-debida-diligencia.canvas`
-Para construir el archivo Canvas en Obsidian, cree tarjetas vinculadas a las notas anteriores y utilice exactamente estas etiquetas en las flechas:
-
-* `[Proceso: Firma y custodia en Dropbox Sign]` $\xrightarrow{\text{se sustenta en}}$ `[Norma: Ley Comercio Electrónico Arts. 14, 15, 53]`
-* `[Proceso: Firma sin ECI acreditada ARCOTEL]` $\xrightarrow{\text{genera un riesgo de}}$ `[Hallazgo 1: Pérdida de presunción probatoria]`
-* `[Acción: Integración ECI / FirmaEC + aviso]` $\xrightarrow{\text{reduce el riesgo de}}$ `[Hallazgo 1: Pérdida de presunción probatoria]`
-* `[Acción: Integración ECI / FirmaEC + aviso]` $\xrightarrow{\text{se verifica mediante}}$ `[Evidencia: Validación en FirmaEC y convenio ECI]`
-* `[Proceso: Almacenamiento cloud e IA]` $\xrightarrow{\text{genera un riesgo de}}$ `[Hallazgo 2: Sanción LOPDP 0.7%-1% por transferencia/DPA]`
-* `[Acción: DPA Ecuador + IA desactivada por defecto]` $\xrightarrow{\text{reduce el riesgo de}}$ `[Hallazgo 2: Sanción LOPDP 0.7%-1%]`
-* `[Proceso: Gestión de incidentes / Data Center]` $\xrightarrow{\text{se sustenta en}}$ `[Norma: Ley Ciberseguridad 2026 Art. 20-I / LOPDP Art. 43]`
-* `[Proceso: Gestión de incidentes]` $\xrightarrow{\text{genera un riesgo de}}$ `[Hallazgo 3: Multa 1%-1.5% por no reportar al CSIRT]`
-* `[Acción: Protocolo 2-3-5 días al CSIRT y Autoridad]` $\xrightarrow{\text{se verifica mediante}}$ `[Evidencia: IRP actualizado y actas de simulacro]`
+## 3. Guía de Relaciones para `Mapa-de-debida-diligencia.canvas`
+Al construir el archivo Canvas en Obsidian, vincular cada tarjeta a las notas anteriores usando estas conexiones etiquetadas:
+* `[01-Caracterizacion: Flujo de firma simple y eIDAS]` $\xrightarrow{\text{se sustenta en}}$ `[02-Marco: Ley Comercio Electrónico Arts. 52-53]`
+* `[01-Caracterizacion: Flujo de firma simple y eIDAS]` $\xrightarrow{\text{genera un riesgo de}}$ `[03-Hallazgos: Hallazgo 1 - Falta de presunción probatoria]`
+* `[03-Hallazgos: Acción B - Integración ECI ARCOTEL]` $\xrightarrow{\text{reduce el riesgo de}}$ `[03-Hallazgos: Impugnación judicial Art. 54]`
+* `[03-Hallazgos: Acción B - Integración ECI ARCOTEL]` $\xrightarrow{\text{se verifica mediante}}$ `[Evidencia: Validación exitosa en FirmaEC]`
+* `[01-Caracterizacion: Custodia nube global y API]` $\xrightarrow{\text{genera un riesgo de}}$ `[03-Hallazgos: Hallazgo 2 - Transferencia y falta de DPA LOPDP]`
+* `[01-Caracterizacion: Gestión de contratos con sector público/privado]` $\xrightarrow{\text{se sustenta en}}$ `[02-Marco: LOTAIP 2023 Arts. 8, 10, 37 y 43]`
+* `[01-Caracterizacion: Monitoreo e historial de auditoría]` $\xrightarrow{\text{se sustenta en}}$ `[02-Marco: Ley Ciberseguridad 2026 Art. 20-I y LOPDP Art. 43]`

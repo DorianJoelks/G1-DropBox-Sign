@@ -1,58 +1,69 @@
-# Guía Personal de Sustentación y Defensa: Proyecto Dropbox Sign
+# Guía Personal de Sustentación y Defensa Oral: Dropbox Sign en Ecuador
 
-Este documento está diseñado para que domines el **contexto jurídico ecuatoriano**, entiendas **por qué y cómo aplica cada ley** a **Dropbox Sign** (y a un eventual centro de datos en Ecuador) y puedas responder con solvencia tanto la pregunta clave como las repreguntas del docente o de otros grupos.
-
----
-
-## 1. El "Hilo Conductor" del Caso (Para empezar la exposición)
-* **Qué es Dropbox Sign:** Es un servicio SaaS de gestión documental y firma electrónica en la nube (web, móvil y API). Permite subir documentos, enviarlos para firma, registrar marcas de tiempo (*audit trail*), proteger archivos contra alteraciones (AES-256, SOC 2 Tipo II, ISO 27001) y guardarlos automáticamente.
-* **El choque central con Ecuador:** Dropbox Sign afirma que sus firmas son "legalmente vinculantes en EE. UU., la UE, el Reino Unido y muchos países del mundo", apoyándose en estándares como ESIGN o eIDAS. **Sin embargo, en Ecuador la validez probatoria plena (la presunción legal de autoría e integridad) depende de un sistema regulado por ARCOTEL.**
+> **Propósito de este documento:** Material de estudio personal para dominar el contexto jurídico de cada ley ecuatoriana aplicada al proyecto, entender exactamente **por qué y cómo aplica a Dropbox Sign**, responder con seguridad la **pregunta clave de exposición** y defender las repreguntas del docente o de otros grupos.
 
 ---
 
-## 2. Mapa Mental de las 7 Leyes Aplicadas (Contexto y Aplicación Exacta)
+## 1. Tesis Central del Proyecto (En 30 Segundos)
+**Dropbox Sign** es una plataforma SaaS de gestión de documentos firmados electrónicamente que ya cumple estándares internacionales (AES-256, SOC 2 Tipo II, ISO 27001, eIDAS/QES). Sin embargo, **operar legalmente en Ecuador no es automático**:
+1. Su firma electrónica simple vale como **prueba** (Art. 52 Ley de Comercio Electrónico), pero **no goza de presunción legal** porque Dropbox Sign no está acreditado ante **ARCOTEL** ni revalida sus certificados en el país (Art. 53).
+2. Al ofrecer servicios en Ecuador (incluso con su plan gratuito de 3 firmas/mes), queda sujeta a la **LOPDP**, a la nueva **Ley Orgánica para el Fortalecimiento de la Ciberseguridad (mayo de 2026)** como Prestador de Servicios Digitales (PSD) y al **COIP**.
+3. Si contrata con entidades públicas o privados que manejan recursos o información pública, se activa la **LOTAIP (2023)**, cuyo incumplimiento puede suspender al proveedor del **Registro Único de Proveedores (RUP)**.
 
-### 1. Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos (2002) — *La ley más crítica para el producto*
-* **Contexto en Ecuador:** Es la norma base que equipara los mensajes de datos y las firmas electrónicas con los documentos en papel y las firmas manuscritas (Arts. 2 y 14).
-* **El matiz clave que debes explicar:**
-  * Toda firma electrónica sirve como medio de prueba (Art. 52), **PERO** solo la firma certificada por una **Entidad de Certificación de Información (ECI) acreditada ante ARCOTEL** tiene **presunción legal** de que no fue alterada y de que pertenece al firmante (Art. 53).
-  * Si Dropbox Sign opera en Ecuador sin acreditarse ante ARCOTEL (Art. 29) ni revalidar certificados extranjeros mediante una ECI local (Art. 28 y Disp. Gen. Primera), sus firmas siguen siendo "mensajes de datos", pero **pierden esa presunción automática** y no sirven para desmaterializar documentos que exijan solemnidad física.
-  * Además, si contrata con consumidores directos en Ecuador, aplican los **Arts. 47, 49 y 50**: jurisdicción en el domicilio del consumidor y obligación de informar claramente las condiciones, limitaciones y derecho a copia impresa.
+---
 
-### 2. Ley Orgánica de Protección de Datos Personales — LOPDP (2021, reformada 2026) — *La ley de mayor riesgo económico*
-* **Contexto en Ecuador:** Protege el derecho constitucional a la protección de datos (Constitución Art. 66.19 y Art. 92).
-* **Cómo aplica aunque Dropbox no tenga oficinas en Ecuador:** Por el **Art. 3 numeral 3** (alcance extraterritorial): basta con ofrecer servicios (incluso el plan gratuito de 3 firmas al mes) a personas residentes en Ecuador para quedar sujeto a la LOPDP.
-* **Los 4 puntos clave para defender:**
-  1. **Doble rol:** Dropbox Sign es **Responsable** de los datos de cuenta y facturación de sus usuarios, y **Encargado** de los contratos que suben las empresas clientes. Como encargado, necesita un **contrato de encargo (Art. 34)** que limite sus instrucciones y obligue a devolver o destruir datos al terminar el servicio.
-  2. **Transferencias internacionales (Arts. 55–60):** Como los documentos firmados viajan a servidores fuera del país (o se conectan con CRM/IA), requiere país adecuado, cláusulas contractuales vinculantes o Normas Corporativas Vinculantes. *(Si abre un centro de datos en Ecuador, evita la transferencia internacional en el almacenamiento base, pero queda sujeta a inspección física directa en el país bajo el Art. 3.1).*
-  3. **Plazos de brechas (Art. 43 reformado en 2026 y Art. 46):** Encargado avisa al responsable en **2 días**; responsable avisa al titular en **3 días** (si hay riesgo) y a la Autoridad + organismo de control + CSIRT en **5 días**.
-  4. **Multas (Arts. 71–72):** Leves **0.1% a 0.7%**; Graves **0.7% a 1%** del volumen de negocio.
+## 2. Contexto y Aplicación de las 7 Leyes Ecuatorianas (Guía para Contestar)
 
-### 3. Ley Orgánica para el Fortalecimiento de la Ciberseguridad (R.O. 290, 22 de mayo de 2026) — *La norma más reciente*
-* **Contexto en Ecuador:** Reforma la Ley de Transformación Digital y Audiovisual para crear un marco nacional de ciberseguridad, el **CSIRT Nacional** (en coordinación con EcuCERT de ARCOTEL) y obligaciones para el sector digital.
-* **Cómo aplica a Dropbox Sign:** La ley define expresamente al **Prestador de Servicios Digitales (PSD)** incluyendo **servicios en la nube y centros de datos** (Art. 2 num. 17).
-* **Obligaciones concretas (Art. 20-A num. 2 y Art. 20-I):** Bajo el principio de **responsabilidad compartida**, Dropbox Sign debe implementar medidas de seguridad basadas en estándares internacionales (SGSI, gestión de riesgos, cumplimiento LOPDP) en todo lo que esté bajo su esfera de control. Además, las empresas contratantes pueden exigirle informes de auditoría y certificaciones (como SOC 2 Tipo II e ISO 27001).
-* **Reforma clave:** Modifica el Art. 43 de la LOPDP para exigir que toda brecha de datos se notifique también al **CSIRT** en 5 días, y fija multas muy graves de **1% a 1.5%** del volumen de negocio si se ocultan incidentes críticos o no se reportan ataques que afecten derechos de terceros (Arts. 20-R y 20-U), además de posibles restricciones para contratar con el Estado (Art. 20-W).
+### Eje 1: Código Orgánico Integral Penal (COIP)
+* **Contexto de la ley:** Tipifica los delitos contra la intimidad y contra la seguridad de los activos de los sistemas de información y comunicación, además de regular cómo se recaba prueba digital.
+* **¿Cómo aplica a Dropbox Sign?**
+  * **Protege la plataforma:** Si un tercero intercepta un enlace de firma (*phishing*, Art. 230), accede sin permiso a cuentas (Art. 234), altera o borra documentos firmados (Art. 232) o filtra bases de datos de firmantes (Art. 229), comete delito penal en Ecuador.
+  * **Novedad clave (Reforma mayo 2026 al Art. 232):** Antes, cualquier prueba de penetración (*pentesting*) podía rozar el tipo penal de ataque a sistemas. Hoy, la reforma exime expresamente de delito al ***hacking* ético autorizado** con consentimiento expreso del titular y bajo la Ley de Ciberseguridad.
+  * **Validez del contenido digital (Art. 500):** Los PDFs firmados y los *audit trails* son contenido digital admisible en juicio, pero ninguna autoridad puede interceptarlos sin orden judicial previa (Art. 476).
 
-### 4. Código Orgánico Integral Penal — COIP (2014, reformado 2026) — *Protección penal y pruebas digitales*
-* **Contexto en Ecuador:** Tipifica los delitos contra la seguridad de los sistemas de información y regula la prueba digital.
-* **Cómo aplica a Dropbox Sign:**
-  * **Protección frente a ataques externos e internos:** Tipifica la **revelación ilegal de bases de datos** (Art. 229), la **interceptación ilegal y *phishing*** (Art. 230 — crítico si suplantan enlaces de firma), el **ataque a la integridad de sistemas** (Art. 232) y el **acceso no consentido** (Art. 234).
-  * **Regla de auditoría (Reforma 2026 al Art. 232):** Ya no es delito hacer pruebas de penetración (*hacking ético*) si existe **consentimiento expreso** del titular del sistema y se siguen los procedimientos de la Ley de Ciberseguridad.
-  * **Prueba penal (Arts. 476 y 500):** Los documentos y *audit trails* son "contenido digital" válido en juicio, pero ninguna autoridad puede interceptar comunicaciones sin **orden judicial previa**.
+### Eje 2: Ley Orgánica de Protección de Datos Personales (LOPDP — 2021, reformada en 2026)
+* **Contexto de la ley:** Desarrolla los Arts. 66.19 y 92 de la Constitución. Protege los datos personales de personas naturales y sigue el modelo europeo (GDPR), pero con plazos propios y multas sobre el volumen de negocio.
+* **¿Cómo aplica a Dropbox Sign?**
+  * **No necesita oficina en Ecuador para quedar sujeta:** Por el **Art. 3 num. 3**, basta con ofrecer servicios a residentes en Ecuador (gratis o pagados).
+  * **Doble rol:** Es **Responsable** por los datos de cuenta y facturación del usuario que se registra; y es **Encargado** cuando una empresa ecuatoriana sube contratos con datos de sus empleados o clientes para firmarlos. Esto exige obligatoriamente un **contrato de encargo / DPA (Art. 34)** y confidencialidad con el personal (Art. 47.10).
+  * **Plazos de brechas (Reforma mayo 2026 al Art. 43):** Si hay una filtración de documentos firmados: el **Encargado** avisa al cliente en **2 días**; el **Responsable** avisa a la Autoridad de Protección de Datos, al órgano de control y al **CSIRT correspondiente** en **5 días**, y al **titular** en **3 días** (Art. 46).
+  * **Transferencia internacional (Arts. 55–60):** Guardar contratos en servidores de EE. UU. o usar integraciones externas de IA exige país adecuado, garantías contractuales vinculantes o autorización.
+  * **Sanciones:** 0.1%–0.7% (leves, Art. 71) y 0.7%–1% (graves, Art. 72). Si no tiene domicilio en Ecuador, se notifica a la autoridad de su país de origen (Art. 72 inc. final).
 
-### 5. Ley Orgánica de Transparencia y Acceso a la Información Pública — LOTAIP (2004) — *Aplica de forma condicionada*
-* **Contexto en Ecuador:** Garantiza el derecho ciudadano a acceder a la información pública (Constitución Art. 18.2).
-* **Cuándo aplica a Dropbox Sign:** No aplica a contratos privados entre particulares, **pero sí aplica si una entidad pública o una empresa privada que maneja recursos públicos** usa Dropbox Sign para firmar y custodiar archivos públicos (Arts. 3 y 4).
-* **Riesgo concreto:** El Art. 4 califica a las instituciones privadas depositarias de archivos públicos como **administradoras obligadas a garantizar el acceso**. Si una entidad privada que custodia archivos públicos incumple una orden judicial de entrega, su representante legal enfrenta multas de **$100 a $500 USD por día** (Art. 23).
+### Eje 3: Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos (2002)
+* **Contexto de la ley:** Otorga equivalencia funcional al mensaje de datos frente al papel (Art. 2) y a la firma electrónica frente a la manuscrita (Art. 14).
+* **¿Cómo aplica a Dropbox Sign? (El corazón del proyecto):**
+  * **¿Por qué Dropbox Sign NO es una Entidad Certificadora en Ecuador?** Porque el Art. 29 exige autorización expresa de la autoridad ecuatoriana de telecomunicaciones (**ARCOTEL** bajo la Norma Técnica ARCOTEL-2024-0176). Dropbox Sign no consta en ese catastro.
+  * **Diferencia entre Art. 52 y Art. 53 (¡Pregunta fija de examen!):**
+    * Bajo el **Art. 52**, una firma de Dropbox Sign SÍ es un **medio de prueba** en juicio, pero si la otra parte la impugna, quien presenta el documento debe probar técnicamente su autenticidad (Art. 54).
+    * Bajo el **Art. 53**, solo la firma emitida por una **ECI acreditada ante ARCOTEL** goza de **presunción legal** de autoría e integridad (se presume verdadera salvo prueba en contrario).
+  * **Solución legal para certificados extranjeros (eIDAS/QES):** El **Art. 28** y la **Disposición General Primera** permiten **revalidar** certificados extranjeros a través de una ECI acreditada en Ecuador.
 
-### 6. Propiedad Intelectual (Constitución + Ley de Comercio Electrónico + ref. COESCCI)
-* **Contexto y aplicación:** La Constitución (Art. 322) reconoce la propiedad intelectual y la Ley de Comercio Electrónico (Art. 4) somete todo mensaje de datos a las leyes de propiedad intelectual.
-* **Doble protección:** Protege el software, API y SDKs de Dropbox Sign frente a copias o uso ilícito, y protege las obras/documentos confidenciales que suben los usuarios ecuatorianos. *(Nota honesta para la exposición: El texto completo del Código Ingenios / COESCCI de 2016 no fue cargado en el cuaderno, pero se cita su referencia oficial desde la LOPDP y la base constitucional del Art. 322).*
+### Eje 4: Ley Orgánica de Transparencia y Acceso a la Información Pública (LOTAIP — 2023)
+* **Contexto de la ley (¡Ojo con la actualización!):** La LOTAIP vigente fue aprobada el **31 de enero de 2023** y **derogó expresamente** la antigua LOTAIP de 2004 (Disposición Derogatoria Primera). Amplía los principios de transparencia activa, pasiva, colaborativa y focalizada bajo la rectoría de la **Defensoría del Pueblo** (Art. 12).
+* **¿Cómo aplica a Dropbox Sign?**
+  * **Aplicabilidad condicionada (Art. 8):** No aplica a contratos puramente privados entre dos empresas privadas. **Sí aplica** cuando Dropbox Sign es usado por entidades del sector público (Art. 8.1), empresas con participación estatal (Art. 8.2), personas jurídicas privadas que manejen recursos públicos (Art. 8.3), concesionarios o contratistas de servicios públicos (Art. 8.4), ONGs con convenios públicos (Art. 8.5) o **privados que posean información pública** (Art. 8.9).
+  * **Protección de contratos privados y datos personales (Art. 4.5 y Art. 9):** La ley protege como **Información Confidencial** los datos personales (remitiendo a la LOPDP), la privacidad, los intereses comerciales legítimos, patentes, derechos de autor y secretos comerciales.
+  * **Custodia e integridad (Art. 10):** Prohíbe alterar, ocultar o destruir archivos públicos digitales y hace personal y solidariamente responsable a quien los administre o conserve.
+  * **Disociación y entrega en 10 días (Arts. 5.4, 34 y 37):** Si un contrato público firmado en Dropbox Sign contiene cédulas o datos personales, no se niega todo el documento: se entrega en **10 días** (+5 de prórroga) una **versión pública** tachando/disociando lo confidencial.
+  * **Sanción clave para privados (Art. 43):** A diferencia de la ley derogada de 2004, la LOTAIP 2023 sanciona a los representantes legales de **sujetos obligados de derecho privado** que incumplan transparencia activa o pasiva con la **suspensión del Registro Único de Proveedores (RUP)** mientras dure el incumplimiento (y a ONGs con inhabilitación para proyectos estatales).
 
-### 7. Contratos de Software (Proveedor y Contratante)
-* **Perspectiva de Dropbox (Proveedor):** Los contratos electrónicos son válidos (Ley Comercio Electrónico Art. 45) y pueden remitir a políticas en línea si hay aceptación expresa (Art. 3). En contratos B2B puede pactar arbitraje y delimitar su esfera de control (Ley Ciberseguridad Art. 20-I), pero en contratos con consumidores finales rige el domicilio del consumidor (Art. 47).
-* **Perspectiva del Cliente en Ecuador (Contratante):** Debe exigir un **DPA** (LOPDP Art. 34) y puede exigir certificaciones e informes de auditoría (Ley Ciberseguridad Art. 20-I num. 2).
+### Eje 5: Propiedad Intelectual (Constitución + Ley de Comercio Electrónico + COESCCI)
+* **Contexto:** Reconocida en el Art. 322 de la Constitución y desarrollada en el Código Ingenios (COESCCI, R.O.S. 899 de 2016, citado en la LOPDP).
+* **¿Cómo aplica a Dropbox Sign?** Protege tanto el software de Dropbox (código, API, SDKs, marca) como la titularidad de los documentos y anexos cargados por los usuarios (Art. 4 Ley de Comercio Electrónico y Art. 4.5.d LOTAIP 2023). *(Nota transparente: el texto íntegro del COESCCI no está cargado en el cuaderno).*
+
+### Eje 6: Contratos de Software (Proveedor y Contratante)
+* **Contexto:** Libertad de contratación (Art. 66.16 CRE), validez de contratos electrónicos (Art. 45 Ley Comercio Electrónico) e incorporación por remisión de términos enlazados (Art. 3).
+* **¿Cómo aplica a Dropbox Sign?**
+  * Como **proveedor**, Dropbox valida sus Términos y Privacidad mediante enlace (Art. 3), pero frente a consumidores finales en Ecuador rige el domicilio del consumidor (Art. 47) y no puede eludir su esfera de control bajo el principio de responsabilidad compartida.
+  * Como **contratante**, una empresa ecuatoriana debe exigir: DPA bajo Art. 34 LOPDP, punto de contacto técnico permanente y entrega de auditorías/certificaciones internacionales (Art. 20-I num. 2 Ley de Ciberseguridad).
+
+### Eje 7: Ley Orgánica para el Fortalecimiento de la Ciberseguridad (Mayo de 2026)
+* **Contexto de la ley:** Publicada en el **Quinto Suplemento del R.O. Nº 290 del 22 de mayo de 2026**. Regula la ciberseguridad nacional, crea el **CSIRT Nacional** (articulado con EcuCERT de ARCOTEL) y regula por primera vez a los proveedores cloud.
+* **¿Cómo aplica a Dropbox Sign?**
+  * **Es un PSD por definición legal (Art. 2 num. 17):** Incluye explícitamente a *servicios en la nube y centros de datos*.
+  * **Responsabilidad compartida (Art. 20-A.2 y Art. 20-I):** Dropbox responde por los componentes bajo su esfera de control (infraestructura, cifrado, disponibilidad, gestión de riesgos, cumplimiento de LOPDP, punto de contacto técnico y reporte oportuno de incidentes al cliente).
+  * **Multas severas (Arts. 20-R a 20-U):** 0.1%–0.7% (leves), 0.7%–1% (graves) y **1%–1.5% del volumen de negocio** por infracciones muy graves como **ocultar incidentes críticos o no informar ciberataques/brechas que afecten derechos de terceros**, además de restricciones para contratar con el Estado (Art. 20-W).
 
 ---
 
@@ -60,22 +71,19 @@ Este documento está diseñado para que domines el **contexto jurídico ecuatori
 
 > **Pregunta:** *¿Qué debería hacer primero la empresa, por qué y cómo comprobarían que lo hizo?*
 
-* **Qué hacer primero:** Resolver la **adecuación jurídica de la firma electrónica en Ecuador** (Hallazgo 1) integrando soporte/revalidación con una **Entidad de Certificación de Información (ECI) acreditada ante ARCOTEL** y publicando avisos diferenciados para firma simple vs. certificada (junto con el **DPA adaptado a la LOPDP**, Hallazgo 2).
-* **Por qué:** Porque el valor central de Dropbox Sign es ofrecer contratos "legalmente vinculantes". Si opera sin ECI acreditada o revalidada en Ecuador, sus firmas **pierden la presunción legal de autoría e integridad del Art. 53** de la Ley de Comercio Electrónico, exponiendo a sus clientes a impugnaciones judiciales y a Dropbox a reclamos por información insuficiente al consumidor (Art. 50).
-* **Cómo comprobarlo:**
-  1. Verificando el convenio o integración con una ECI activa en el **listado oficial de ARCOTEL**.
-  2. Ejecutando una firma de prueba en la API/plataforma y validando el PDF resultante en **FirmaEC**.
-  3. Verificando en los Términos de Servicio en español la distinción expresa entre firma simple y firma certificada ecuatoriana.
+1. **¿Qué debe hacer primero?**  
+   Integrar mediante la **Dropbox Sign API** la compatibilidad con certificados de firma electrónica emitidos por **Entidades de Certificación de Información (ECI) acreditadas ante ARCOTEL** (o suscribir un convenio de revalidación de sus certificados extranjeros conforme al Art. 28 y Disposición General Primera de la Ley de Comercio Electrónico).
+2. **¿Por qué?**  
+   Porque sin certificación acreditada ante ARCOTEL, las firmas de Dropbox Sign solo tienen valor de prueba simple (Art. 52) y **carecen de presunción legal de autoría e inalterabilidad (Art. 53)**. Si un firmante impugna un contrato en Ecuador, el cliente pierde certeza jurídica inmediata y no puede desmaterializar documentos (Art. 7). Es el bloqueo comercial y legal número uno antes de vender en el país.
+3. **¿Cómo comprobaríamos que lo hizo?**  
+   (a) Verificando el convenio o conector técnico con una ECI listada en el catastro oficial de ARCOTEL; (b) firmando un documento de prueba en Dropbox Sign y validándolo en el portal oficial **FirmaEC** con resultado íntegro y válido; y (c) revisando la actualización de los términos legales para Ecuador.
 
 ---
 
-## 4. Posibles Repreguntas del Docente y Cómo Contestarlas
-
-1. **¿Significa que una firma hecha hoy en Dropbox Sign en Ecuador es ilegal o nula?**
-   * *Respuesta:* **No es nula.** Según los **Arts. 2, 14 y 52** de la Ley de Comercio Electrónico, sigue siendo un mensaje de datos válido y admisible como prueba en juicio. Lo que ocurre es que **no tiene la presunción legal automática del Art. 53** (que solo tienen las firmas certificadas por una ECI acreditada ante ARCOTEL). Por eso, en caso de conflicto, quien presenta la firma simple debe probar técnicamente su autoría e integridad, y no sirve para desmaterializar actos que exijan solemnidad.
-
-2. **Si Dropbox no tiene oficinas ni servidores en Ecuador, ¿igual le pueden multar bajo la LOPDP o la Ley de Ciberseguridad?**
-   * *Respuesta:* **Sí bajo la LOPDP**, porque su **Art. 3 numeral 3** establece aplicación extraterritorial a toda empresa extranjera que ofrezca servicios (incluso gratuitos) a residentes en Ecuador, y el **Art. 72** permite notificar la sanción a la autoridad de protección de datos del domicilio principal de la empresa. Y si instala un centro de datos en Ecuador o presta servicios en la nube como PSD bajo la **Ley de Ciberseguridad (2026)**, queda sujeta directamente al régimen de responsabilidad compartida del **Art. 20-I**.
-
-3. **¿Qué cambia si Dropbox decide instalar un centro de datos físico en Ecuador?**
-   * *Respuesta:* Elimina el problema de transferencia internacional para el almacenamiento local (Arts. 55–60 LOPDP), **pero** somete a la empresa a jurisdicción territorial directa en Ecuador (Art. 3.1 LOPDP), a inspecciones y auditorías locales, a la definición de PSD de infraestructura/nube bajo la Ley de Ciberseguridad 2026 (Art. 2.17 y 20-I) y a la coordinación técnica obligatoria con el CSIRT Nacional / EcuCERT.
+## 4. Banco de Repreguntas Probables (Defensa Rápida)
+* **¿Dropbox Sign es ilegal en Ecuador si no está acreditada ante ARCOTEL?**  
+  *Respuesta:* No es ilegal; sus firmas son válidas como principio general y admisibles como medio de prueba (Arts. 14 y 52), pero **no tienen la presunción legal del Art. 53** ni sirven para desmaterialización o trámites que exijan firma certificada ante ARCOTEL.
+* **¿Qué cambió con la LOTAIP 2023 respecto a los proveedores privados?**  
+  *Respuesta:* Derogó la ley de 2004 y en su **Art. 43** estableció que los representantes legales de sujetos obligados de derecho privado que incumplan transparencia activa o pasiva son sancionados con la **suspensión del Registro Único de Proveedores (RUP)** mientras dure el incumplimiento.
+* **¿Por qué la Ley de Ciberseguridad de 2026 no responsabiliza a Dropbox por todo lo que haga el cliente?**  
+  *Respuesta:* Porque el **Art. 20-A num. 2** y el **Art. 20-I** aplican el **principio de responsabilidad compartida**: Dropbox responde únicamente por los elementos bajo su esfera de control (infraestructura cloud, cifrado, disponibilidad y reporte de incidentes sobre sus recursos).

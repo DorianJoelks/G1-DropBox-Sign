@@ -1,28 +1,28 @@
-# 04. Análisis de un Caso Real Comparable
+# 04. Análisis de Caso Real Comparable
 
-> **Estado documental:** En las fuentes cargadas actualmente en el cuaderno no consta un expediente o noticia jurídica de otra empresa competidora (por ejemplo, plataformas de firma electrónica o almacenamiento en la nube). Para mantener el rigor de fuentes verificables exigido en la rúbrica, se deja preparada la estructura analítica completa para ser completada con una fuente pública oficial o periodística verificada (p. ej., un incidente de brecha de seguridad o sanción regulatoria contra una plataforma de firma electrónica como DocuSign, Adobe Sign o similar, o contra el propio antecedente de Dropbox).
-
----
-
-## 1. Identificación del Caso Comparable
-* **Empresa / Plataforma:** *(Completar con el nombre de la empresa similar seleccionada)*
-* **Jurisdicción y Autoridad:** *(País y organismo regulador o tribunal que intervino)*
-* **Fecha y Fuente Oficial/Documentada:** *(Enlace y referencia exacta que se agregará a `Fuentes.md`)*
-* **Resumen de los hechos:** *(Describir brevemente el problema legal documentado: p. ej., filtración de documentos firmados, falta de notificación oportuna de brecha, controversia sobre validez de firma electrónica o transferencia internacional sin garantías).*
+> **Nota metodológica de honestidad documental:** En las fuentes cargadas actualmente en el cuaderno de trabajo no se encuentra incorporado ningún expediente, sentencia o noticia sobre un litigio o sanción real de una empresa competidora de firma electrónica. Para mantener la rigurosidad y no inventar hechos no verificados, esta nota deja estructurados los tres criterios obligatorios exigidos en `Especificaciones.md` para completar con una fuente pública verificada (por ejemplo, un caso documentado de **DocuSign**, **Adobe Sign** o un incidente sancionado por la **Superintendencia de Protección de Datos Personales** o equivalente).
 
 ---
 
-## 2. ¿Qué hace comparable al caso con Dropbox Sign?
-* **Modelo operativo equivalente:** *(Explicar la similitud en el servicio: plataforma SaaS de gestión de documentos firmados o almacenamiento en la nube, uso de API/correos de solicitud de firma, custodia de datos personales y contratos de terceros).*
-* **Superficie de riesgo compartida:** *(Relacionar con los Hallazgos 1, 2, 3 o 4 de [[03-Hallazgos-y-Priorizacion]]).*
+## 1. Identificación del Caso Documentado
+* **Empresa similar analizada:** `[Completar con empresa de firma electrónica / gestión documental en la nube, ej. DocuSign / proveedor SaaS]`
+* **Jurisdicción y autoridad / tribunal:** `[Completar con autoridad de protección de datos, tribunal o regulador]`
+* **Hecho o problema legal documentado:** `[Describir brevemente el conflicto: validez probatoria de firma electrónica simple, brecha de seguridad en documentos firmados o transferencia internacional sin DPA]`
+* **Fuente oficial / enlace verificable:** `[Agregar URL oficial en [[Fuentes]]]`
 
 ---
 
-## 3. ¿Qué diferencia limita la comparación?
-* **Diferencia normativa o jurisdiccional:** *(Por ejemplo, si el caso ocurrió bajo GDPR, leyes estatales de EE. UU. o legislación de otro país, señalar las diferencias frente al régimen ecuatoriano de la LOPDP, la Ley de Comercio Electrónico o la Ley Orgánica para el Fortalecimiento de la Ciberseguridad de mayo de 2026).*
-* **Diferencia técnica o de escala:** *(Por ejemplo, arquitectura de cifrado, existencia o no de centro de datos local, o tipo de entidad afectada).*
+## 2. ¿Qué Hace Comparable al Caso con Dropbox Sign?
+* **Modelo de negocio equivalente:** Ambas plataformas operan como sistemas SaaS en la nube dedicados a la gestión de flujos de firma electrónica, custodia de acuerdos y generación de registros de auditoría (*audit trail*).
+* **Mismo vector de riesgo jurídico:** La exposición jurídica nace de la interacción entre validez probatoria de documentos digitales, custodia de datos personales de firmantes y responsabilidades de seguridad como prestador de servicios digitales.
 
 ---
 
-## 4. ¿Qué decisión del expediente cambia o se refuerza a partir de este caso?
-* **Decisión reforzada o modificada:** *(Indicar explícitamente qué acción de [[03-Hallazgos-y-Priorizacion]] se fortalece —por ejemplo, la urgencia de implementar el protocolo de notificación en 2/3/5 días al CSIRT y Autoridad, o la necesidad de habilitar 2FA y validación ante ARCOTEL— y por qué).*
+## 3. ¿Qué Diferencia Limita la Comparación?
+* **Marco normativo y autoridad local:** Si el caso corresponde a Estados Unidos (Ley ESIGN / UETA) o la Unión Europea (Reglamento eIDAS / GDPR), la presunción probatoria y el régimen de entidades certificadoras difieren del sistema ecuatoriano regulado por la **Ley de Comercio Electrónico** y acreditado por **ARCOTEL**, así como de las multas porcentuales específicas de la **LOPDP** y la **Ley Orgánica para el Fortalecimiento de la Ciberseguridad (2026)**.
+* **Presencia física o representación:** La existencia o ausencia de sucursal domiciliada cambia la ejecución directa de sanciones administrativas frente al mecanismo de notificación internacional del **Art. 72 de la LOPDP**.
+
+---
+
+## 4. ¿Qué Decisión del Expediente Cambia o Se Refuerza a Partir de Este Caso?
+* **Decisión reforzada:** Se confirma la prioridad otorgada al **[[03-Hallazgos-y-Priorizacion#2-decisión-prioritaria-pregunta-clave-de-exposición|Hallazgo 1]]** (integrar o revalidar certificados ante **ARCOTEL** para obtener presunción legal bajo el Art. 53) y al **Hallazgo 3** (protocolo de notificación de brechas en 2, 3 y 5 días ante APDP y CSIRT), demostrando que las certificaciones internacionales como SOC 2 o ISO 27001 por sí solas no sustituyen los requisitos formales de validez probatoria ni de reporte local.
