@@ -1,6 +1,6 @@
 # Interpretación Jurídica y Aplicación a Dropbox Sign (`Interpretacion-y-Aplicacion-Dropbox-Sign.md`)
 
-> **Propósito:** Este documento realiza un **match 1 a 1** con `[[Leyes-y-Articulos-Literales-Ecuador]]` mediante los códigos `[LEY-01]` a `[LEY-32]`, explicando el alcance jurídico de cada norma y cómo impacta operativamente a **Dropbox Sign** en Ecuador.
+> **Propósito:** Este documento realiza un **match 1 a 1** con [[Leyes-y-Articulos-Literales-Ecuador]] mediante los códigos [[Leyes-y-Articulos-Literales-Ecuador#`[LEY-01]` Acceso a la información pública (Art. 18, num. 2)|LEY 01]] a [[Leyes-y-Articulos-Literales-Ecuador#`[LEY-32]` Clasificación de infracciones, sanciones económicas y medidas accesorias (Arts. 20-R, 20-S, 20-T, 20-U y 20-W)|LEY 32]], explicando el alcance jurídico de cada norma y cómo impacta operativamente a **Dropbox Sign** en Ecuador.
 
 ---
 
